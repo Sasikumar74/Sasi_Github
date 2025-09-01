@@ -17,7 +17,10 @@ public class Class_2 {
 	@Test(groups= "smoke")
 	public void methode_6() {
 		
-		System.out.println("method_6");
+		System.out.println("method_6"):
+			System.out.println("method_7"):
 	}
+
+
 
 }
